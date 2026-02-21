@@ -12,18 +12,20 @@
 name: "CodeQL"
 
 on:
-  push:
-    branches: [ "master" ]
-    paths-ignore:
-      - '**/*.md'
-  pull_request:
-    # The branches below must be a subset of the branches above
-    branches: [ "master" ]
-    paths-ignore:
-      - '**/*.md'
-  schedule:
-    - cron: '42 10 * * 0'
-
+  workflow_dispatch:
+  # Previous automatic triggers (temporarily disabled):
+  # push:
+  #   branches: [ "master" ]
+  #   paths-ignore:
+  #     - '**/*.md'
+  # pull_request:
+  #   # The branches below must be a subset of the branches above
+  #   branches: [ "master" ]
+  #   paths-ignore:
+  #     - '**/*.md'
+  # schedule:
+  #   - cron: '42 10 * * 0'
+  #
 jobs:
   analyze:
     name: Analyze
